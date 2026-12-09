@@ -2,15 +2,12 @@
 
 import { useState } from "react";
 
-export default function LikeButton() {
-    const [likes, setLikes] = useState(0);
+export default function FavoriteButton() {
+  const [favorite, setFavorite] = useState(false);
 
-    return (
-        <button
-            onClick={() => setLikes(likes + 1)}
-            className="px-4 py-2 bg-blue-600 text-white rounded"
-        >
-            Likes: {likes}
-        </button>
-    );
+  return (
+    <button onClick={() => setFavorite(!favorite)}>
+      {favorite ? "Favorited" : "Add to favorites"}
+    </button>
+  );
 }

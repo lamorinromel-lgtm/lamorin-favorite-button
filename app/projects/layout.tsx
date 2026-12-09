@@ -1,15 +1,25 @@
-import { ReactNode } from "react";
+import Link from "next/link";
 
 export default function ProjectsLayout({
   children,
 }: {
-  children: ReactNode;
+  children: React.ReactNode;
 }) {
   return (
-    <section>
-      <h2>ROMEL LAMORIN | MY PROJECTS</h2>
-      <hr />
+    <>
+      <header className="navbar">
+        <Link href="/" className="logo">
+          ROMEL LAMORIN
+        </Link>
+
+        <nav>
+          <Link href="/">Home</Link>
+          <Link href="/about">About</Link>
+          <Link href="/projects">Projects</Link>
+        </nav>
+      </header>
+
       {children}
-    </section>
+    </>
   );
 }

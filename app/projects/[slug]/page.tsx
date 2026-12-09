@@ -1,35 +1,14 @@
-import Link from "next/link";
-import LikèButton from "./like-button";
-import { notFound } from "next/navigation";
 import { projects } from "@/lib/projects";
+import ProjectsSearch from "./projects-search";
 
-type Props = {
-  params: Promise<{ slug: string }>;
-};
-
-export default async function ProjectPage({ params }: Props) {
-  const { slug } = await params;
-
-  if (slug === "broken") {
-    throw new Error("This project page is broken!");
-  }
-
-  // 2-second demo delay to show the loading screen
-  await new Promise((resolve) => setTimeout(resolve, 2000));
-
-  const project = projects.find((item) => item.slug === slug);
-
-  if (!project) {
-    notFound();
-  }
-
+export default function ProjectsPage() {
   return (
     <main>
-      <h1>{project.name}</h1>
-      <p>{project.description}</p>
+      <h1>My Projects</h1>
 
-      <Link href="/projects">Back to Projects</Link>
-    <LikeButton />
+      <p>Explore my projects below.</p>
+
+      <ProjectsSearch projects={projects} />
     </main>
   );
 }

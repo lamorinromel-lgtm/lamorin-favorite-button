@@ -1,18 +1,18 @@
 "use client";
 
 export default function Error({
-  error,
-  retry,
+  reset,
 }: {
-  error: Error;
-  retry: () => void;
+  error: Error & { digest?: string };
+  reset: () => void;
 }) {
   return (
-    <main>
-      <h1>Something Went Wrong!</h1>
-      <p>{error.message}</p>
+    <main className="container">
+      <h1>Something went wrong!</h1>
 
-      <button onClick={() => retry()}>
+      <p>Unable to load the project.</p>
+
+      <button className="btn" onClick={() => reset()}>
         Try Again
       </button>
     </main>

@@ -1,20 +1,18 @@
+
 export const projects = [
   {
-    slug: "gasoline-inventory-system",
-    name: "Gasoline Inventory System",
-    description:
-      "A system that manages gasoline stocks, fuel types, deliveries, and sales.",
+    slug: "portfolio-website",
+    name: "Portfolio Website",
+    description: "A personal website showcasing my skills and projects.",
   },
   {
-    slug: "lgu-inabanga-website",
-    name: "LGU Inabanga Website",
-    description:
-      "A website that provides information about the Municipality of Inabanga, its services, and offices.",
+    slug: "student-management",
+    name: "Student Management System",
+    description: "A system for managing student information and records.",
   },
   {
-    slug: "garden-supply-store",
-    name: "Garden Supply Store",
-    description:
-      "A web-based system for managing garden products, suppliers, customers, and orders.",
+    slug: "inventory-system",
+    name: "Inventory System",
+    description: "An application for managing products and inventory.",
   },
 ];
